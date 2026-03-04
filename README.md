@@ -54,6 +54,8 @@ Learning resources to develop skills across the frontend and related areas. PR's
 
 [GreatFrontEnd. Front End System Design Playbook](https://www.greatfrontend.com/front-end-system-design-playbook)
 
+[FrontendAtlas. Frontend System Design Interview Blueprint](https://frontendatlas.com/guides/system-design-blueprint)
+
 ### Operating systems
 [CS 162: Operating Systems and System Programming - Berkley](https://inst.eecs.berkeley.edu/~cs162/fa20/)
 
