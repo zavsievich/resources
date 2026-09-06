@@ -291,4 +291,6 @@ Learning resources to develop skills across the frontend and related areas. PR's
 
 [Resumake](https://resumake.io/)
 
+[ResumeAI](https://withresumeai.com/) - AI resume builder with free ATS checks (3/day anonymous, 10/day free account) and State of ATS 2026 (738 employers; Workday 37.9%)
+
 [OpenResume - Free Open-source Resume Builder and Parser](https://www.open-resume.com/)
