@@ -164,6 +164,8 @@ Learning resources to develop skills across the frontend and related areas. PR's
 
 [Type-level TypeScript course](https://type-level-typescript.com/)
 
+[The Concise TypeScript Book](https://github.com/gibbok/typescript-book)
+
 [Become the TypeScript Wizard](https://www.totaltypescript.com/)
 
 ### WebAssembly
