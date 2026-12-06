@@ -145,6 +145,8 @@ Learning resources to develop skills across the frontend and related areas. PR's
 
 [Deep JavaScript Book](https://exploringjs.com/deep-js/toc.html)
 
+[Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers)
+
 [JavaScript. The Core: 2nd Edition](http://dmitrysoshnikov.com/ecmascript/javascript-the-core-2nd-edition/)
 
 [Just JavaScript book by Dan Abramov](https://justjavascript.com/)
